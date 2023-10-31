@@ -1,0 +1,10 @@
+- The RESTful APIs are manually tested using Postman:
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/4d29583b-a565-4c03-bd9e-d7b8af3f9680)
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/85158061-0e19-4761-839a-717d7a7d8702)
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/24533c06-b74e-4a8f-9e12-91eb69574cda)
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/e6ab7d94-90da-4de8-826e-d032ee651096)
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/87219691-4d93-4716-af55-cbd0766c7ae3)
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/370cff18-09f3-4654-921d-ea6f2a9eaf07)
+- The MongoDB Atlas data screenshot:
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/8c068203-324e-49ee-8761-e7712b0aad0a)
+    - ![image](https://github.com/yfloveyq/jubo_diagnostic_backend/assets/13744502/4be24528-b918-496d-b976-d1ee8cf1b892)
